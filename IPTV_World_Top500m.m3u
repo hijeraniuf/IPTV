@@ -59,6 +59,8 @@ https://av.hellasnet.tv/rst/trt/index.m3u8
 https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="epirustv1.gr" tvg-logo="https://i.imgur.com/QB3aSl1.png" tvg-country="GR" tvg-name="Epirus TV 1" tvg-chno="39" group-title="01 - Ελλάδα",Epirus TV 1
 https://rtmp.win:3929/live/epiruslive.m3u8
+#EXTINF:-1 tvg-id="MADTV.gr" tvg-logo="https://i.imgur.com/S0hPYmI.png" tvg-name="MAD TV" tvg-chno="40" group-title="01 - Ελλάδα",MAD TV
+https://prod-fastly-p.video.pscp.tv/b/Transcoding/v1/hls/AF6FiTBZ3TWLuhXDuJVYfe-nasJqJVAXepzD9EDBMFIIhCvjzxGPKNydumqeQwblRWgiR0YhG9-rH-F0VzogZQ/transcode/eu-central-1/periscope-replay-direct-prod-eu-central-1-public/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ183MjBwMzBfMTAiLCJIZWlnaHQiOjcyMCwiS2JwcyI6Mjc1MCwiV2lkdGgiOjEyODB9.ldktM4fCFRfkP4ZEBfZPKtlAUNAcTPkoz994YJAzWpE/dynamic_playlist.m3u8?type=live
 #EXTINF:-1 tvg-id="PanikTV.gr@SD" tvg-logo="https://i.imgur.com/13C3CPr.png" tvg-name="Panik TV" tvg-chno="40" group-title="01 - Ελλάδα",Panik TV
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 tvg-id="4E.gr" tvg-logo="https://i.imgur.com/Ed085oJ.png" tvg-country="GR" tvg-name="4E" tvg-chno="41" group-title="01 - Ελλάδα",4E
